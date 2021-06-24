@@ -16,3 +16,8 @@ delete : 2117294875
 esc : 27
 
 ctrl + D : 4
+
+-----
+ctrl + C 와 ctrl + \\ 는 signal 함수를 이용한다.
+
+[signal 정리 페이지](https://github.com/Minishell-study/allowed_function_study/wiki/signal,-kill)
