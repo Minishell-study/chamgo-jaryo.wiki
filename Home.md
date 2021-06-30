@@ -8,4 +8,5 @@ Welcome to the chamgo-jaryo wiki!
 ***
 
 ### MAN BASH 한국어 자료<br/>
-https://mug896.github.io/bash-shell/builtin_commands.html
+https://mug896.github.io/bash-shell/builtin_commands.html<br/>
+[basic(공백, $?, return, 메타문자)](https://mug896.github.io/bash-shell/basics.html)
