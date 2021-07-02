@@ -1,3 +1,9 @@
+-----
+# 주의사항
+
+##### envp 에 _=value 에는 지금 수행중인 프로그램인 /현재절대경로/minishell 이 들어가있다.
+##### env 나 printenv 를 수행할 때 bash 와 동일하게 출력하고싶다면, bash 와 동일한 value로 바꿔줘야한다.
+-----
 https://stackoverflow.com/questions/2821043/allowed-characters-in-linux-environment-variable-names
 
 환경 변수 이름은 알파벳(소문자, 대문자 모두 허용), 숫자, _(언더바) 의 경우에 허용된다.
