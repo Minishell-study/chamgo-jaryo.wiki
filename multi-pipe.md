@@ -5,8 +5,8 @@ ex) cat | cat | ls 실행 시 ls 가 출력되고, cat 에 들어갈 input 을 �
 
 --- 이해 안 되는 예시 (1)
 
-bash-3.2$ ls | wc 
-       6       6      47
-bash-3.2$ ls | wc | cat > 1
-bash-3.2$ cat 1
-       7       7      49
+`bash-3.2$ ls | wc `
+       `6       6      47`
+`bash-3.2$ ls | wc | cat > 1`
+`bash-3.2$ cat 1`
+       `7       7      49`
