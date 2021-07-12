@@ -19,3 +19,16 @@ naMe123_test 라는 이름의 환경변수가 있다면 (만약 naMe123_test=YLE
 일반적으로 echo "$PWD is here'를 수행했을 때 현재경로 is here 로 출력되는 것도 space 가 환경변수 이름으로 혀용되지 않기때문에
 
 $부터 space 전까지의 문자를 환경변수 이름으로 인식하여 변수값을 찾아 출력하기 때문이다.
+
+---------------
+case to think about
+
+`bash-3.2$ echo 1 > "$USER"`
+
+`bash-3.2$ cat "$USER"`
+
+`1`
+
+`bash-3.2$ echo "$USER"`
+
+`DEFT`
